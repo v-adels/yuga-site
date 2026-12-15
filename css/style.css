@@ -143,3 +143,79 @@
   max-width: 780px;
   margin: 0 auto;
 }
+.directions {
+  background: #FFFFFF;
+}
+.section-title{
+  font-family: 'NeueMachina', sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  color: #182818;
+  letter-spacing: -0.06em;
+  text-transform: uppercase;
+  margin-bottom: 35px;
+  padding-left: 100px;
+}
+.fonblok{
+  background-color: #182818;
+}
+.directions-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px 100px;
+}
+.direction-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.card-h{
+  height: 350px;
+  background-image: url("../img/hatha.jpg");     
+  background-position: center top;
+  background-repeat: no-repeat;              
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 60px;
+}
+.card-v{
+  height: 350px;
+  background-image: url("../img/vinyasa.jpg");     
+  background-position: center top;
+  background-repeat: no-repeat;              
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 60px;
+}
+.card-a{
+  height: 350px;
+  background-image: url("../img/ashtanga.jpg");     
+  background-position: center top;
+  background-repeat: no-repeat;              
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 60px;
+}
+.directions-title{
+  font-family: 'NeueMachina', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #182818;
+  letter-spacing: -0.06em;
+  margin-bottom: 13px;
+  margin-top: 1px;
+  text-align: center;
+}
+.dir-text{
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  color: #000000;
+  letter-spacing: -0.06em;
+  text-align: center;
+  padding: 0px 24px;
+}
