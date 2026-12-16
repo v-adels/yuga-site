@@ -75,21 +75,72 @@
         </div>
         </section>
 
-        <section>
+        <section class="quiz-section" id="quiz">
         <h2 class="section-title">Не знаешь с чего начать?</h2>
-        <div class="quiz-content">
+
+        <!-- Стартовый экран -->
+        <div class="quiz-content" id="quizIntro">
             <div class="quiz-image">
             <img src="img/kviz.jpg" alt="Йога на природе">
             </div>
             <div class="quiz-info">
-            <p class="quiz-text">Пройди короткий квиз -<br>мы подберем направление именно для тебя</p>
+            <p class="quiz-text">Пройди короткий квиз —<br>мы подберем направление именно для тебя</p>
             <div class="quiz-arrow">
                 <img src="img/krug.png" alt="Круг">
             </div>
-            <a href="#quiz-form" class="quiz-btn">Пройти квиз</a>
+            <button class="quiz-btn" id="quizStartBtn">Пройти квиз</button>
             </div>
         </div>
-        </section>        
+
+        <!-- Блок вопросов (скрыт до клика) -->
+        <div class="quiz-questions" id="quizQuestions" style="display: none;">
+
+            <div class="quiz-block">
+            <p class="quiz-question">Какая главная цель практики?</p>
+            <div class="quiz-options">
+                <button class="quiz-option" data-score="hatha">А. Снять стресс, замедлиться, восстановить силы и гибкость.</button>
+                <button class="quiz-option" data-score="ashtanga">Б. Получить ощутимую физическую нагрузку, развить силу и выносливость.</button>
+                <button class="quiz-option" data-score="hatha">В. Выстроить ровную осанку, глубоко проработать позы с опорами или попрактиковать дыхание и медитацию.</button>
+                <button class="quiz-option" data-score="vinyasa">Г. Взбодриться, добавить динамики и нестандартных ощущений.</button>
+            </div>
+            </div>
+
+            <div class="quiz-block">
+            <p class="quiz-question">Какой темп занятия комфортнее?</p>
+            <div class="quiz-options">
+                <button class="quiz-option" data-score="hatha">А. Медленный и спокойный, с долгим удержанием поз.</button>
+                <button class="quiz-option" data-score="vinyasa">Б. Непрерывный поток, связки движений в ритме дыхания.</button>
+                <button class="quiz-option" data-score="hatha">В. Размеренный, с вниманием к деталям или чередованием дыхательных техник и расслабления.</button>
+                <button class="quiz-option" data-score="ashtanga">Г. Активный и бодрый.</button>
+            </div>
+            </div>
+
+            <div class="quiz-block">
+            <p class="quiz-question">Что важнее в процессе?</p>
+            <div class="quiz-options">
+                <button class="quiz-option" data-score="hatha">А. Глубокое расслабление и перезагрузка нервной системы.</button>
+                <button class="quiz-option" data-score="ashtanga">Б. Чёткий ритм, кардио- и силовой эффект.</button>
+                <button class="quiz-option" data-score="vinyasa">В. Размеренный, с вниманием к деталям или чередованием дыхательных техник и расслабления.</button>
+                <button class="quiz-option" data-score="vinyasa">Г. Активный и бодрый.</button>
+            </div>
+            </div>
+
+            <div class="quiz-submit-wrap">
+            <button class="quiz-submit" id="quizSubmit">нажми чтобы получить результат</button>
+            </div>
+
+        </div>
+
+        <!-- Результат (скрыт) -->
+        <div class="quiz-result" id="quizResult" style="display: none;">
+            <p class="quiz-result-label">Твоё направление:</p>
+            <h3 class="quiz-result-name" id="quizResultName"></h3>
+            <p class="quiz-result-desc" id="quizResultDesc"></p>
+            <a href="#contacts" class="quiz-result-btn">Записаться на занятие</a>
+            <button class="quiz-restart" id="quizRestart">Пройти заново</button>
+        </div>
+
+        </section>       
      
         <section>
         <h2 class="section-title">Подбери занятие по настроению</h2>
@@ -414,6 +465,6 @@
         </footer>
 
     </main>
-
+<script src="js/quiz.js"></script>
 </body>
 </html>
