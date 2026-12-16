@@ -142,57 +142,67 @@
 
         </section>       
      
-        <section>
+        <section class="mood-section" id="mood">
         <h2 class="section-title">Подбери занятие по настроению</h2>
-        <p class="mood-subtitle">Как ты чувствуешь себя сегодня?</p>
+        <p class="mood-subtitle">Как ты чувствуешь себя сегодня? (выбери 1-2)</p>
 
         <div class="mood-grid">
-            <div class="mood-card">
+            <div class="mood-card" data-mood="calm">
             <div class="mood-img">
                 <img src="img/cpokoino.png" alt="Спокойно">
             </div>
             <p class="mood-label">спокойно</p>
             </div>
 
-            <div class="mood-card">
+            <div class="mood-card" data-mood="anxious">
             <div class="mood-img">
                 <img src="img/trevozshno.png" alt="Тревожно">
             </div>
             <p class="mood-label">тревожно</p>
             </div>
 
-            <div class="mood-card">
+            <div class="mood-card" data-mood="tired">
             <div class="mood-img">
                 <img src="img/ystala.png" alt="Устала">
             </div>
             <p class="mood-label">устала</p>
             </div>
 
-            <div class="mood-card">
+            <div class="mood-card" data-mood="distracted">
             <div class="mood-img">
                 <img src="img/rasseyana.png" alt="Рассеяна">
             </div>
             <p class="mood-label">рассеяна</p>
             </div>
 
-            <div class="mood-card">
+            <div class="mood-card" data-mood="energetic">
             <div class="mood-img">
                 <img src="img/bodro.png" alt="Бодро">
             </div>
             <p class="mood-label">бодро</p>
             </div>
 
-            <div class="mood-card">
+            <div class="mood-card" data-mood="silence">
             <div class="mood-img">
                 <img src="img/tishina.png" alt="Хочется тишины">
             </div>
             <p class="mood-label">хочется тишины</p>
             </div>
         </div>
+
         <div class="plc-btn">
-            <a href="#quiz-form" class="mood-btn">Подобрать занятие по настроению</a>
+            <button class="mood-btn" id="moodSubmit">Подобрать занятие по настроению</button>
         </div>
-        </section>  
+
+        <!-- Результат (скрыт) -->
+        <div class="mood-result" id="moodResult" style="display: none;">
+            <p class="mood-result-label">Тебе подойдёт:</p>
+            <h3 class="mood-result-name" id="moodResultName"></h3>
+            <p class="mood-result-desc" id="moodResultDesc"></p>
+            <a href="#contacts" class="mood-result-btn">Записаться на занятие</a>
+            <button class="mood-restart" id="moodRestart">Выбрать другое настроение</button>
+        </div>
+        </section> 
 
         <section class="timetable" id="schedule">
         <h2 class="section-title">Расписание занятий</h2>
@@ -466,5 +476,6 @@
 
     </main>
 <script src="js/quiz.js"></script>
+<script src="js/mood.js"></script>
 </body>
 </html>
