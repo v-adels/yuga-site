@@ -916,3 +916,110 @@
 .quiz-restart:hover {
   opacity: 0.7;
 }
+
+/* интерактив настроения */
+.mood-section {
+  background: #FFFFFF;
+  padding-bottom: 80px;
+}
+
+.mood-card {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 3px solid transparent;
+}
+
+.mood-card:hover {
+  transform: translateY(-4px);
+}
+
+.mood-card.selected {
+  border-color: #182818;
+  background-color: #C8C8C8;
+}
+
+.mood-card.selected .mood-img {
+  box-shadow: 0 0 0 3px #182818;
+}
+
+.mood-hint {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  color: #182818;
+  text-align: center;
+  margin: 15px 0 0 0;
+  opacity: 0.7;
+}
+
+/* результат настроения */
+.mood-result {
+  text-align: center;
+  padding: 50px 100px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.mood-result-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 22px;
+  font-weight: 300;
+  color: #000000;
+  margin: 0;
+}
+
+.mood-result-name {
+  font-family: 'NeueMachina', sans-serif;
+  font-size: 56px;
+  font-weight: 700;
+  color: #182818;
+  letter-spacing: -0.04em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.mood-result-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 22px;
+  font-weight: 300;
+  color: #000000;
+  line-height: 1.4;
+  max-width: 600px;
+  margin: 0 0 20px 0;
+}
+
+.mood-result-btn {
+  font-family: 'NeueMachina', sans-serif;
+  background-color: #182818;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+  padding: 20px 40px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: background-color 0.2s ease;
+}
+
+.mood-result-btn:hover {
+  background-color: #2a4030;
+}
+
+.mood-restart {
+  background: none;
+  border: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  color: #182818;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-top: 15px;
+}
+
+.mood-restart:hover {
+  opacity: 0.7;
+}
